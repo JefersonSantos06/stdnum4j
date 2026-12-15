@@ -30,6 +30,7 @@
 6600 bank="Banking Circle S.A., Czech Republic"
 6700 bank="Všeobecná úverová banka a.s., pobočka Praha" bic="SUBACZPP" certis="True"
 6800 bank="Sberbank CZ, a.s. v likvidaci" bic="VBOECZ2X" certis="True"
+7101 bank="Penta Bank, a. s., pobočka Česká republika" bic="PNTBCZPP"
 7910 bank="Deutsche Bank Aktiengesellschaft Filiale Prag, organizační složka" bic="DEUTCZPX" certis="True"
 7950 bank="Raiffeisen stavební spořitelna a.s." certis="True"
 7960 bank="ČSOB Stavební spořitelna, a.s." certis="True"

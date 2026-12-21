@@ -2,7 +2,7 @@
 # each institution holds, with its BIC and its name.
 # Generated from grouped_list_current.xlsx downloaded from
 # https://www.nbb.be/doc/be/be/protocol/grouped_list_current.xlsx
-# Version 01/09/2026
+# version 11/12/2026
 000-049 bic="GEBABEBB" bank="BNP Paribas Fortis"
 050-099 bic="GKCCBEBB" bank="BELFIUS BANQUE"
 100-100 bic="NBBEBEBB203" bank="Belgische Nationalbank"
@@ -24,6 +24,7 @@
 132-132 bic="BNAGBEBB" bank="Banque Nagelmackers"
 133-134 bic="CTBKBEBX" bank="Beobank"
 137-137 bic="GEBABEBB" bank="BNP Paribas Fortis"
+139-139 bic="N/A" bank="Uitwisselingscentrum en Verrekening (U.C.V./C.E.C.)"
 140-149 bic="GEBABEBB" bank="BNP Paribas Fortis"
 150-150 bic="BCMCBEBB" bank="Bancontact Payconiq Company"
 167-167 bic="BUNQBEB2XXX" bank="BUNQ, Belgian Branch"
